@@ -139,3 +139,45 @@ html[data-theme=light] .phone{background:#1d2633}
 .contact-social:hover span.mono,.contact-social:focus-visible span.mono{color:var(--pulse)}
 .contact-mark.contact-social{display:flex}
 @media(max-width:600px){.contact-mark.contact-social{margin-top:28px}.contact-social-stage{width:72px}}
+
+/* 07 / Veja antes: vitrine do gerador de prévias (vision-lab-cje.pages.dev) */
+.lab-grid{display:grid;grid-template-columns:1fr 1fr;grid-template-areas:"copy stage" "action stage";grid-template-rows:auto 1fr;column-gap:90px;padding-top:55px;align-items:start}
+.lab-copy{grid-area:copy}.lab-action{grid-area:action}.lab-stage{grid-area:stage}
+.lab-copy h2{font-size:clamp(44px,4.6vw,72px);line-height:.98;letter-spacing:-.035em}
+.lab-copy>p{font-size:19px;line-height:1.5;color:var(--muted);margin-top:24px;max-width:520px}
+.lab-controls{display:grid;gap:18px;margin:34px 0 30px;max-width:520px}
+.lab-action .form-footnote{max-width:520px}
+.lab-controls fieldset{border:0;padding:0;margin:0}
+.lab-controls legend{font-size:11px;letter-spacing:.065em;color:var(--info);padding:0}
+.lab-options{grid-template-columns:repeat(3,1fr)}
+.lab-styles{grid-template-columns:repeat(4,1fr)}
+.lab-options label{font-size:12px}
+.lab-options label:has(input:focus-visible){outline:2px solid var(--pulse);outline-offset:2px}
+.lab-swatch{width:14px;height:14px;margin-left:auto;flex:none;border:1px solid var(--line);background:var(--sw)}
+.lab-swatch[data-p=noite]{--sw:linear-gradient(135deg,#1F2A44 50%,#F2B53A 50%)}
+.lab-swatch[data-p=vinho]{--sw:linear-gradient(135deg,#F7EDE8 50%,#8E2C3B 50%)}
+.lab-swatch[data-p=terra]{--sw:linear-gradient(135deg,#F3EEE9 50%,#6B4532 50%)}
+.lab-swatch[data-p=perola]{--sw:linear-gradient(135deg,#F7EFF1 50%,#A8466F 50%)}
+.lab-stage{margin:0}
+.lab-stage figcaption{font-size:11px;line-height:1.65;letter-spacing:.065em;color:var(--muted);margin-top:16px}
+.lab-frame{border:1px solid var(--line);background:var(--surface);max-width:460px;margin-left:auto}
+.lab-bar{display:flex;align-items:center;gap:6px;padding:11px 14px;border-bottom:1px solid var(--line);font-size:11px;color:var(--muted)}
+.lab-bar i{width:7px;height:7px;border-radius:50%;background:var(--line)}
+.lab-bar span{margin-left:10px}
+.lab-page{--bg:#1F2A44;--surf:#27355A;--txt:#FFF4E0;--mut:#C9C3D6;--lin:#34436B;--ac:#F2B53A;--ac-ink:#1F2A44;--titulo:var(--sans);--peso:700;background:var(--bg);color:var(--txt);padding:22px 24px 28px;transition:background .35s,color .35s}
+.lab-page[data-paleta=vinho]{--bg:#F7EDE8;--surf:#FFFFFF;--txt:#3A1F24;--mut:#7D6166;--lin:#EAD8D1;--ac:#8E2C3B;--ac-ink:#FFFFFF;--titulo:Georgia,"Times New Roman",serif;--peso:400}
+.lab-page[data-paleta=terra]{--bg:#F3EEE9;--surf:#FFFFFF;--txt:#2B211C;--mut:#74655C;--lin:#E2D8CF;--ac:#6B4532;--ac-ink:#FFFFFF;--titulo:Georgia,"Times New Roman",serif;--peso:700}
+.lab-page[data-paleta=perola]{--bg:#F7EFF1;--surf:#FFFFFF;--txt:#2A1E24;--mut:#74626B;--lin:#EBDCE1;--ac:#A8466F;--ac-ink:#FFFFFF;--titulo:var(--sans);--peso:300}
+.lab-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--lin)}
+.lab-brand{font-weight:700;font-size:15px}
+.lab-pill{display:inline-block;border-radius:999px;background:var(--ac);color:var(--ac-ink);font-size:12px;font-weight:600;padding:8px 14px;white-space:nowrap}
+.lab-eyebrow{margin-top:26px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.lab-title{font-family:var(--titulo);font-weight:var(--peso);font-size:32px;line-height:1.08;letter-spacing:-.02em;margin-top:10px}
+.lab-motif{display:block;width:150px;height:18px;margin-top:16px;fill:none;stroke:var(--ac);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.lab-sub{font-size:14px;color:var(--mut);margin-top:14px}
+.lab-services{list-style:none;padding:0;margin:20px 0 22px;display:grid;gap:8px}
+.lab-services li{background:var(--surf);border:1px solid var(--lin);border-radius:10px;padding:11px 14px;font-size:14px;transition:background .35s,border-color .35s}
+.lab-pill-main{font-size:13px;padding:11px 18px}
+@media(max-width:1150px){.lab-grid{column-gap:50px}}
+@media(max-width:850px){.lab-grid{grid-template-columns:1fr;grid-template-areas:"copy" "stage" "action";grid-template-rows:auto;padding-top:30px}.lab-controls{margin-bottom:32px}.lab-stage{margin-bottom:32px}.lab-frame{margin-left:0}}
+@media(max-width:600px){.lab-options{grid-template-columns:1fr}.lab-styles{grid-template-columns:1fr 1fr}.lab-copy>p{font-size:17px}.lab-title{font-size:27px}.lab-page{padding:18px 18px 24px}.lab-cta{max-width:none;width:100%}}

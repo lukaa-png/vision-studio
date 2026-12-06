@@ -250,3 +250,60 @@
   reduceMotion.addEventListener('change', setScrollEffects);
   new MutationObserver(setScrollEffects).observe(root, { attributes: true, attributeFilter: ['data-motion'] });
 })();
+
+// 07 / Veja antes: a mini prévia troca de área e de estilo, e o botão leva as escolhas ao gerador.
+// Os textos são os mesmos do gerador (vision-lab); só o que muda entre as áreas fica aqui.
+(() => {
+  const lab = document.querySelector('.preview-lab');
+  if (!lab) return;
+  const GERADOR = 'https://vision-lab-cje.pages.dev/';
+  const SVG = 'http://www.w3.org/2000/svg';
+  const unha = x => `M${x + 23} 3C${x + 30} 3 ${x + 32} 9 ${x + 32} 13L${x + 32} 22Q${x + 32} 25 ${x + 29} 25L${x + 17} 25Q${x + 14} 25 ${x + 14} 22L${x + 14} 13C${x + 14} 9 ${x + 16} 3 ${x + 23} 3Z`;
+  const AREAS = {
+    trancas: {
+      profissao: 'Trancista',
+      frase: 'Sua trança do jeito que você imaginou.',
+      servicos: ['Knotless', 'Box braids', 'Nagô'],
+      motivo: ['M0 14C20 2 40 2 60 14S100 26 120 14S160 2 180 14S220 26 240 14', 'M0 14C20 26 40 26 60 14S100 2 120 14S160 26 180 14S220 2 240 14']
+    },
+    unhas: {
+      profissao: 'Nail designer',
+      frase: 'Unhas feitas com calma, capricho e hora marcada.',
+      servicos: ['Fibra de vidro', 'Esmaltação em gel', 'Nail art'],
+      motivo: [[0, 48, 96, 144, 192].map(unha).join('')]
+    },
+    olhar: {
+      profissao: 'Lash e brow designer',
+      frase: 'Um olhar natural, do jeito que é seu.',
+      servicos: ['Design de sobrancelha', 'Lash lifting', 'Volume russo'],
+      motivo: ['M20 22Q120 -2 220 22', 'M44.0 16.9L41.5 7.9M68.0 13.2L67.2 4.2M92.0 10.9L92.8 1.9M116.0 10.0L118.5 1.0M140.0 10.5L144.2 1.5M164.0 12.3L169.9 3.3M188.0 15.5L195.6 6.5']
+    }
+  };
+  const page = lab.querySelector('#lab-page');
+  const link = lab.querySelector('#lab-link');
+  const escolha = name => lab.querySelector(`input[name="${name}"]:checked`).value;
+
+  function render() {
+    const area = escolha('lab-area');
+    const estilo = escolha('lab-estilo');
+    const a = AREAS[area];
+    page.dataset.nicho = area;
+    page.dataset.paleta = estilo;
+    lab.querySelector('#lab-eyebrow').textContent = a.profissao;
+    lab.querySelector('#lab-title').textContent = a.frase;
+    lab.querySelector('#lab-services').replaceChildren(...a.servicos.map((nome) => {
+      const li = document.createElement('li');
+      li.textContent = nome;
+      return li;
+    }));
+    lab.querySelector('#lab-motif').replaceChildren(...a.motivo.map((d) => {
+      const path = document.createElementNS(SVG, 'path');
+      path.setAttribute('d', d);
+      return path;
+    }));
+    link.href = `${GERADOR}?${new URLSearchParams({ nicho: area, estilo })}`;
+  }
+
+  lab.addEventListener('change', render);
+  render();
+})();

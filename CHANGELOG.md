@@ -2,6 +2,12 @@
 
 Este registro documenta etapas anteriores de forma retrospectiva. O histórico Git começa com a organização do projeto no GitHub, sem commits retroativos.
 
+## 06/12/2026 — Veja antes: vitrine do gerador de prévias
+
+- Seção nova "07 / VEJA ANTES" logo depois do contato. O visitante escolhe a área (tranças, unhas, cílios e sobrancelha) e um dos quatro estilos, e uma mini prévia muda na hora.
+- "Montar minha prévia" abre o gerador completo (vision-lab-cje.pages.dev) em outra aba, já com a área e o estilo escolhidos.
+- No celular a prévia fica entre as opções e o botão, para a pessoa ver a troca acontecendo.
+
 ## 12/11/2026 — Sai o "bairro" dos textos
 
 - "Negócios do bairro" vira "pequenos negócios" no título, na descrição, no hero, no portfólio e no Estúdio. O termo prendia a Vision a um lugar e afastava clientes de fora da região.
