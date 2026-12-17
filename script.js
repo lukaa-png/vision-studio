@@ -277,6 +277,12 @@
       frase: 'Um olhar natural, do jeito que é seu.',
       servicos: ['Design de sobrancelha', 'Lash lifting', 'Volume russo'],
       motivo: ['M20 22Q120 -2 220 22', 'M44.0 16.9L41.5 7.9M68.0 13.2L67.2 4.2M92.0 10.9L92.8 1.9M116.0 10.0L118.5 1.0M140.0 10.5L144.2 1.5M164.0 12.3L169.9 3.3M188.0 15.5L195.6 6.5']
+    },
+    salao: {
+      profissao: 'Hair stylist',
+      frase: 'Seu cabelo do corte à cor, com cuidado.',
+      servicos: ['Corte', 'Escova', 'Coloração'],
+      motivo: [0, 7, 14].map(y => `M0 ${y + 6}C40 ${y} 80 ${y + 14} 120 ${y + 7}S200 ${y} 240 ${y + 6}`)
     }
   };
   const page = lab.querySelector('#lab-page');

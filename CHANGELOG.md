@@ -2,6 +2,11 @@
 
 Este registro documenta etapas anteriores de forma retrospectiva. O histórico Git começa com a organização do projeto no GitHub, sem commits retroativos.
 
+## 17/12/2026 — Salão no Veja antes
+
+- A vitrine ganha a área **Salão** (hair stylist: corte, escova e coloração), a mesma que entrou no gerador de prévias.
+- As quatro áreas ficam numa grade de duas colunas no desktop, em vez de três com uma sobrando.
+
 ## 06/12/2026 — Veja antes: vitrine do gerador de prévias
 
 - Seção nova "07 / VEJA ANTES" logo depois do contato. O visitante escolhe a área (tranças, unhas, cílios e sobrancelha) e um dos quatro estilos, e uma mini prévia muda na hora.

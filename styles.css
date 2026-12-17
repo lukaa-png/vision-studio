@@ -149,7 +149,7 @@ html[data-theme=light] .phone{background:#1d2633}
 .lab-action .form-footnote{max-width:520px}
 .lab-controls fieldset{border:0;padding:0;margin:0}
 .lab-controls legend{font-size:11px;letter-spacing:.065em;color:var(--info);padding:0}
-.lab-options{grid-template-columns:repeat(3,1fr)}
+.lab-options{grid-template-columns:repeat(2,1fr)}
 .lab-styles{grid-template-columns:repeat(4,1fr)}
 .lab-options label{font-size:12px}
 .lab-options label:has(input:focus-visible){outline:2px solid var(--pulse);outline-offset:2px}
